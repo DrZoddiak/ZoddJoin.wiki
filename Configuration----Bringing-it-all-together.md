@@ -27,9 +27,13 @@ The plugin will filter by permission and priority and display only the one that 
 Let's talk about some of the options.
 
 `join=[]` This is the list of actions that get checked during the join event.
+
 `quit=[]` Same as above but for the quit event
+
 `permission=""` This is a string permission, users who have this permissiom may see this format
+
 `priority=0` This is an Int, Higher the priority the higher the likelyhood it's applied.
+
 `type=""` Type has 3 options, `NORMAL|RANDOM|VANISH`, Normal operates as expected, Random sends a random action from it's list, instead of the entire list like Normal. `VANISH` currently has no effect.
 
 ```
