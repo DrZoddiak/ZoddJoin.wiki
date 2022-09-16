@@ -7,7 +7,7 @@ Available actions and their arguments.
 * AUDIENCEBROADCAST | \<String>
 * BROADCAST | \<String>
 * SOUNDBROADCAST | \<SoundID>[;Int][;Int]
-* TITLEBROADCAST | \<String>
+* TITLEBROADCAST | \<String>;\<String>\[;Int]\[;Int]\[;Int]
 * ACTIONBARMESSAGE | \<String>
 * CONSOLECOMMAND | \<String>
 * MESSAGE | \<String>
