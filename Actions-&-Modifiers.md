@@ -1,5 +1,8 @@
 # Actions
 Available actions and their arguments.
+
+`<> - required`
+`[] - optional`
 * ACTIONBARBROADCAST | \<String>
 * AUDIENCEBROADCAST | \<String>
 * BROADCAST | \<String>
@@ -10,7 +13,7 @@ Available actions and their arguments.
 * MESSAGE | \<String>
 * SOUND | \<SoundID>[Int,Int]
 * TELEPORT | \<WorldKey>;\<Int>;\<Int>;\<Int>
-* TITLEMESSAGE | \<String>
+* TITLEMESSAGE | \<String>;\<String>\[;Int]\[;Int]\[;Int]
 ------------
 # Modifiers
 * CHANCE | \<Int>
