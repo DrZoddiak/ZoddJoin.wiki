@@ -13,5 +13,6 @@ The above hyperlink should help you get started, but as a quick primer --
 # Placeholders
 
 Importantly there is also a placeholder for the Player's name, this is provided by the plugin!
+`<name>`
 
 `<red>Welcome <name>`
