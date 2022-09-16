@@ -18,5 +18,5 @@ Available actions and their arguments.
 
 Chance is the chance that the action will run.
 
-Delay will delay the action from running.
+Delay will delay the action from running, and is in Seconds
 
