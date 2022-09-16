@@ -5,7 +5,9 @@ Formatting is provided by [Mini-Message](https://docs.adventure.kyori.net/minime
 The above hyperlink should help you get started, but as a quick primer --
 
 `<red>You can use color tags`
+
 `<hover:show_text:'<blue>hoverText'>You can make hoverable text elements!`
+
 `<underlined>You can also decorate your text`
 
 # Placeholders
